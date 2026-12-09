@@ -1,0 +1,4 @@
+FM Watch — browser prototype
+Upload index.html, scanner.js and the four PNG templates directly to the root of your GitHub repository. Enable Settings > Pages > Deploy from a branch > main > /(root). Open the resulting HTTPS site in Chrome, click Start tracking, and share the game window.
+No Python or separate OCR installation. Internet access is needed to load Tesseract.js and its English model from third-party CDNs. Screen frames are processed in the browser, not uploaded by this code. History is stored in localStorage for this website and browser profile; Export history makes a backup.
+Experimental port of the prior Python scanner; browser OCR and template matching have not been live-tested. Full scans can be slow. Channel remains unknown unless recognized; no confirmed removals. Shop names and visits can be misrecognized. Templates are cropped UI patterns from the supplied screenshots. Review files before public upload. Server rules still apply.
